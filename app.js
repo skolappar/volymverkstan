@@ -325,7 +325,7 @@ FACTORY.et = (S) => {
   let n; let e = 0; let task = null; let tool; let mode = 'explore';
   const cube = () => {
     const k = n.v; const b = iso(k, k, k, { cell: 7 / k, lw: k > 6 ? 0.03 : 0.05 });
-    S.stage.innerHTML = `<svg viewBox="-6.8 -7.4 13.6 15.4" role="img" aria-label="En kub på 1 dm³ delad i ${k ** 3} småkuber">${b.svg}${text(0, 7.6, '1 dm = 10 cm', { size: 0.85 })}</svg>`;
+    S.stage.innerHTML = `<svg viewBox="-6.8 -7.4 13.6 16.4" role="img" aria-label="En kub på 1 dm³ delad i ${k ** 3} småkuber">${b.svg}${text(0, 8.5, '1 dm = 10 cm', { size: 0.85 })}</svg>`;
     S.read.innerHTML = k === 1 ? 'En kub med kanten 1 dm = 10 cm. Volymen är 1 dm³ = <b>1 liter</b>.'
       : `${k} · ${k} · ${k} = <b>${nf(k ** 3)} småkuber</b> med kanten ${nf(10 / k, 2)} cm.` + (k === 10 ? '<br>Varje småkub är 1 cm³ = 1 ml. <b>1 dm³ = 1 000 cm³ = 1 liter.</b>' : '');
   };
